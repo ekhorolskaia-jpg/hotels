@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Katerina · Hotel Content</title>
+<meta name="description" content="Katerina Khorolskaia — travel & hotel content creator in Argentina. Reels, photos and stories for hotels and lodges.">
+<meta property="og:title" content="Katerina Khorolskaia · Travel & hotel content">
+<meta property="og:description" content="Reels, photos and stories for hotels and lodges. English · Español · Русский">
+<meta property="og:image" content="https://ekhorolskaia-jpg.github.io/hotels/thumb.jpg">
+<meta property="og:url" content="https://ekhorolskaia-jpg.github.io/hotels/">
+<meta property="og:type" content="website">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;1,500&display=swap" rel="stylesheet">
+<style>
+@font-face{font-family:Evolventa;src:url(evolventa-regular.woff2) format('woff2');font-weight:400;font-display:swap}
+@font-face{font-family:Evolventa;src:url(evolventa-bold.woff2) format('woff2');font-weight:600 700;font-display:swap}
+/* VOICE: calm, warm, editorial travel — few hues, lots of air, her own footage carries it
+   IDEA: a travel postcard rack — vertical reels stand like postcards you pick up and play
+   PICTURE: the reel rack itself, first screen; autoplaying muted previews
+   COLOUR+TYPE: white ground, ink, her brand blue #2E5AE9 as the one field; Cormorant italic + Evolventa
+   LAYOUT: name + offer, rack of 7 reels, offer, formats, steps, about, contact */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0c1018);--ink:light-dark(#0f141c,#eef2f8);--mute:light-dark(#566070,#9aa6b8);--line:light-dark(#e3e8f0,#232a36);--blue:#2E5AE9;--soft:light-dark(#DBE5F4,#152038)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Evolventa,"Century Gothic",system-ui,sans-serif;overflow-x:clip}
+.band{padding:clamp(28px,4vw,64px) max(5vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+h1,h2,h3{font-family:"Cormorant Garamond",Georgia,serif;font-style:italic;font-weight:500;margin:0;text-wrap:balance;line-height:1.05}
+h1{font-size:clamp(40px,6vw,64px)}h2{font-size:clamp(32px,4.4vw,48px)}h3{font-size:26px}
+p{margin:0}.lead{font-size:18px;color:var(--mute);max-width:60ch}
+nav{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:18px max(5vw,16px);border-bottom:1px solid var(--line)}
+.brand{font-family:"Cormorant Garamond",serif;font-style:italic;font-size:24px}
+.lang{display:flex;border:1px solid var(--line);border-radius:999px;overflow:hidden}
+.lang button{all:unset;cursor:pointer;padding:10px 16px;min-height:24px;font-size:14px;font-weight:600}
+.lang button[aria-pressed=true]{background:var(--blue);color:#fff}
+.lang button:focus-visible,.btn:focus-visible,.reel:focus-visible{outline:3px solid var(--blue);outline-offset:3px}
+.hero{display:grid;gap:22px;padding-bottom:12px}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 24px;border-radius:999px;background:var(--blue);color:#fff;text-decoration:none;font-weight:600}
+.btn.ghost{background:none;color:var(--ink);border:1px solid var(--line)}
+.row{display:flex;flex-wrap:wrap;gap:12px;align-items:center}
+.rack{display:flex;gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;padding:8px max(5vw,16px) 22px;scrollbar-width:thin}
+.reel{flex:0 0 clamp(200px,24vw,260px);scroll-snap-align:start;position:relative;aspect-ratio:9/16;border-radius:18px;overflow:hidden;background:#111;cursor:pointer;box-shadow:0 14px 30px -18px rgba(10,20,40,.6)}
+.reel video{width:100%;height:100%;object-fit:cover;display:block}
+.reel .tag{position:absolute;left:12px;bottom:12px;background:rgba(255,255,255,.92);color:#0f141c;border-radius:999px;padding:6px 12px;font-size:13px;font-weight:600}
+.reel .snd{position:absolute;right:12px;top:12px;width:36px;height:36px;border-radius:50%;background:rgba(0,0,0,.45);display:grid;place-items:center}
+.reel .snd svg{width:18px;height:18px;fill:#fff}
+.rackbar{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:0 max(5vw,16px)}
+.arrows{display:flex;gap:8px}.arrows button{all:unset;cursor:pointer;width:44px;height:44px;border:1px solid var(--line);border-radius:50%;display:grid;place-items:center}
+.small{font-size:13px;color:var(--mute)}
+.blue{background:var(--blue);color:#fff}.blue .lead,.blue .small{color:#dbe5f4}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr));gap:18px;margin-top:28px}
+.card{border:1px solid var(--line);border-radius:18px;padding:22px;display:grid;gap:8px;align-content:start}
+.blue .card{border-color:rgba(255,255,255,.28)}
+.card b{font-size:17px}
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,4vw,56px);align-items:center}
+.ph{border-radius:20px;overflow:hidden;aspect-ratio:4/5}.ph img{width:100%;height:100%;object-fit:cover;object-position:center 40%;display:block}
+h3.sub{font-size:28px;margin-top:34px}.blue h3.sub:first-of-type{margin-top:24px}
+ul.list{margin:18px 0 0;padding:0;list-style:none;display:grid;gap:10px}
+ul.list li{padding-left:22px;position:relative}ul.list li::before{content:"";position:absolute;left:0;top:.6em;width:8px;height:8px;border-radius:50%;background:var(--blue)}
+.steps{counter-reset:s;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));gap:18px;margin-top:28px}
+.steps div{border-top:2px solid var(--ink);padding-top:14px}
+.steps div::before{counter-increment:s;content:counter(s);font-family:"Cormorant Garamond",serif;font-style:italic;font-size:44px;line-height:1;display:block;margin-bottom:6px;color:var(--blue)}
+.pack{background:var(--soft);border-radius:20px;padding:24px;margin-top:22px}
+footer{border-top:1px solid var(--line)}
+@media(max-width:700px){.two{grid-template-columns:minmax(0,1fr)}.ph{aspect-ratio:1/1}}
+@media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+<nav><span class="brand">Katerina Khorolskaia</span>
+<div class="lang" role="group" aria-label="Language"><button id="l-en" aria-pressed="true">EN</button><button id="l-es" aria-pressed="false">ES</button></div></nav>
+
+<header class="band"><div class="wrap hero">
+<h1 data-en="Travel &amp; hotel content that makes people want to stay" data-es="Contenido de viajes y hoteles que dan ganas de quedarse"></h1>
+<p class="lead" data-en="I’m a designer and art director based in Buenos Aires. I film places the way guests feel them — morning light in the room, the view from the terrace, the walk to the beach — and edit them into vertical reels ready to post." data-es="Soy diseñadora y directora de arte en Buenos Aires. Filmo los lugares como los vive un huésped — la luz de la mañana en la habitación, la vista desde la terraza, el camino a la playa — y los edito en reels verticales listos para publicar."></p>
+<div class="row"><a class="btn" href="#contact" data-en="Invite me to your hotel" data-es="Invitame a tu hotel"></a><a class="btn ghost" href="#offer" data-en="What I create" data-es="Qué creo"></a></div>
+</div></header>
+
+<section aria-label="Reels">
+<div class="rackbar"><p class="small" data-en="Reels from my trips across Argentina — shot and edited by me. Tap to play with sound." data-es="Reels de mis viajes por Argentina — filmados y editados por mí. Tocá para escuchar con sonido."></p>
+<div class="arrows"><button id="prev" aria-label="Previous">←</button><button id="next" aria-label="Next">→</button></div></div>
+<div class="rack" id="rack"></div>
+</section>
+
+<section class="band blue" id="offer"><div class="wrap">
+<h2 data-en="What I create for your hotel" data-es="Qué creo para tu hotel"></h2>
+<h3 class="sub" data-en="At the hotel" data-es="En el hotel"></h3>
+<div class="grid" id="offers"></div>
+<h3 class="sub" data-en="Around the hotel" data-es="Alrededor del hotel"></h3>
+<p class="lead" style="margin-top:8px" data-en="Guests book a trip, not just a room. I show what they’ll live nearby — the way I’ve filmed my own trips across Argentina." data-es="El huésped reserva un viaje, no solo una habitación. Muestro lo que va a vivir cerca — como filmé mis propios viajes por Argentina."></p>
+<div class="grid" id="around"></div>
+</div></section>
+
+<section class="band"><div class="wrap two">
+<div>
+<h2 data-en="How we can work together" data-es="Cómo podemos trabajar juntos"></h2>
+<ul class="list">
+<li data-en="&lt;b&gt;Hosted stay.&lt;/b&gt; You host me for a few nights, I create content during the stay." data-es="&lt;b&gt;Estadía de intercambio.&lt;/b&gt; Me alojás unas noches y creo contenido durante la estadía."></li>
+<li data-en="&lt;b&gt;Content package.&lt;/b&gt; A fixed set of reels and photos with usage rights for your ads and website." data-es="&lt;b&gt;Paquete de contenido.&lt;/b&gt; Un set fijo de reels y fotos con derechos de uso para tus anuncios y web."></li>
+</ul>
+<div class="pack"><b data-en="Example for a 2–3 night stay" data-es="Ejemplo para una estadía de 2–3 noches"></b>
+<ul class="list" id="pack"></ul></div>
+</div>
+<div class="ph"><img src="hotel.jpg" alt="Lakeside hotel among forest in Bariloche, Patagonia"></div>
+</div></section>
+
+<section class="band" style="padding-top:0"><div class="wrap">
+<h2 data-en="How it works" data-es="Cómo funciona"></h2>
+<div class="steps" id="steps"></div>
+</div></section>
+
+<section class="band"><div class="wrap two">
+<div class="ph"><img src="me.jpg" alt="Katerina in a white dress on a sea cliff"></div>
+<div>
+<h2 data-en="Why work with me" data-es="Por qué trabajar conmigo"></h2>
+<ul class="list" id="why"></ul>
+</div>
+</div></section>
+
+<footer class="band" id="contact"><div class="wrap" style="display:grid;gap:16px">
+<h2 data-en="Let’s plan a stay" data-es="Planeemos una estadía"></h2>
+<p class="lead" data-en="Send me your dates and what you’d like to highlight. I reply within 24 hours." data-es="Mandame tus fechas y qué te gustaría destacar. Respondo en 24 horas."></p>
+<div class="row"><a class="btn" href="https://instagram.com/ux_kath">Instagram · @ux_kath</a></div>
+<p class="small" data-en="Based in Buenos Aires · travelling across Argentina and Latin America · English, Español, Русский" data-es="Desde Buenos Aires · viajo por Argentina y Latinoamérica · English, Español, Русский"></p>
+</div></footer>
+
+<script>
+{
+const reels=[["Bariloche","Bariloche"],["Pinamar","Pinamar"],["Cordoba","Córdoba"],["Tigre","Tigre"],["Patagonia","Puerto Pirámides"],["MarDelPlata","Mar del Plata"],["BuenosAires","Buenos Aires"]];
+const T={
+offers:[["Room &amp; suite tours","Recorridos de habitaciones","The space, the light, the details guests look for before booking.","El espacio, la luz y los detalles que el huésped mira antes de reservar."],
+["Amenities","Servicios","Spa, pool, terrace, garden — filmed as an experience, not a list.","Spa, pileta, terraza, jardín — filmados como experiencia, no como lista."],
+["Food &amp; drinks","Comida y bebida","Breakfast, the restaurant, a beer on the terrace, a glass of wine at sunset.","Desayuno, el restaurante, una cerveza en la terraza, una copa de vino al atardecer."],
+["Photos","Fotos","Edited vertical and horizontal photos for Instagram, website and booking platforms.","Fotos editadas verticales y horizontales para Instagram, web y plataformas de reserva."],
+["Raw footage","Material en bruto","All usable clips, so your team can cut more versions later.","Todos los clips útiles, para que tu equipo arme más versiones después."],
+["Captions in 3 languages","Textos en 3 idiomas","English and Spanish (and Russian on request) for local and international guests.","Inglés y español (y ruso a pedido) para huéspedes locales e internacionales."]],
+around:[["Excursions","Excursiones","Boat trips, whale watching, chairlifts to the viewpoints — what you offer or recommend to guests.","Paseos en lancha, avistaje de ballenas, aerosillas a los miradores — lo que ofrecés o recomendás."],
+["Active stays","Estadías activas","Kayak on the lake, bike rides through the pine forest, hikes to the viewpoints.","Kayak en el lago, bici por el bosque de pinos, caminatas a los miradores."],
+["Nature &amp; wildlife","Naturaleza y fauna","Lakes, rivers, sea lions, whales, birds — the reason people travel this far.","Lagos, ríos, lobos marinos, ballenas, aves — el motivo para viajar tan lejos."],
+["Getting there","Cómo llegar","The road trip to your door: mountain roads, coast drives, the first view on arrival.","El viaje hasta tu puerta: rutas de montaña, la costa, la primera vista al llegar."],
+["Local guide","Guía local","Where to eat, drink and walk nearby — short city and town guides for your guests.","Dónde comer, tomar algo y pasear cerca — guías breves para tus huéspedes."],
+["Sunsets &amp; slow moments","Atardeceres y momentos lentos","Golden hour on the beach, evening lights in the garden — the mood that sells a stay.","La hora dorada en la playa, las luces del jardín a la noche — el clima que vende una estadía."]],
+pack:[["3 edited vertical reels (15–30 s)","3 reels verticales editados (15–30 s)"],["10–15 edited photos","10–15 fotos editadas"],["Instagram stories during the stay, with your tag","Historias de Instagram durante la estadía, con tu etiqueta"],["Raw clips delivered via link","Clips en bruto por link"],["Delivery within 7 days after check-out","Entrega dentro de 7 días después del check-out"]],
+steps:[["You share dates and what to highlight","Me contás fechas y qué destacar"],["I send a short shot plan","Te mando un plan de tomas breve"],["I stay, shoot and post stories","Me alojo, filmo y publico historias"],["You get edited reels and photos","Recibís reels y fotos editados"]],
+why:[["&lt;b&gt;Art director’s eye.&lt;/b&gt; Five years in design: composition, light and colour come built in.","&lt;b&gt;Mirada de directora de arte.&lt;/b&gt; Cinco años en diseño: composición, luz y color incluidos."],
+["&lt;b&gt;One person, full cycle.&lt;/b&gt; I plan, shoot and edit myself — no crew in your lobby.","&lt;b&gt;Una persona, ciclo completo.&lt;/b&gt; Planifico, filmo y edito yo — sin equipo en tu lobby."],
+["&lt;b&gt;Native, not an ad.&lt;/b&gt; Reels look like a real guest’s trip, which is why people watch them.","&lt;b&gt;Nativo, no publicidad.&lt;/b&gt; Los reels parecen el viaje real de un huésped, por eso la gente los mira."],
+["&lt;b&gt;Three languages.&lt;/b&gt; English, Spanish and Russian for different audiences.","&lt;b&gt;Tres idiomas.&lt;/b&gt; Inglés, español y ruso para distintos públicos."]]};
+const dec=s=>{const t=document.createElement('textarea');t.innerHTML=s;return t.value};
+const esc=s=>s.replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const rack=document.getElementById('rack');
+rack.innerHTML=reels.map(([f,n])=>`<div class="reel" tabindex="0" role="button" aria-label="${esc(n)} reel"><video src="v/${f}.mp4" poster="v/${f}.jpg" muted loop playsinline preload="metadata"></video><span class="snd" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 9v6h4l5 5V4L8 9H4z"/></svg></span><span class="tag">${esc(n)}</span></div>`).join('');
+const vids=[...rack.querySelectorAll('video')];
+const io=new IntersectionObserver(es=>es.forEach(e=>{const v=e.target;if(e.isIntersecting){v.play().catch(()=>{})}else{v.pause()}}),{threshold:.6});
+vids.forEach(v=>io.observe(v));
+rack.querySelectorAll('.reel').forEach(r=>{const tog=()=>{const v=r.querySelector('video');const on=v.muted;vids.forEach(x=>x.muted=true);v.muted=!on;v.currentTime=on?0:v.currentTime;v.play().catch(()=>{})};r.addEventListener('click',tog);r.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();tog()}})});
+const step=d=>rack.scrollBy({left:d*rack.querySelector('.reel').offsetWidth+d*14,behavior:'smooth'});
+document.getElementById('prev').onclick=()=>step(-1);document.getElementById('next').onclick=()=>step(1);
+rack.addEventListener('keydown',e=>{if(e.key==='ArrowRight')step(1);if(e.key==='ArrowLeft')step(-1)});
+function render(l){
+ const i=l==='es'?1:0;
+ document.documentElement.lang=l;
+ document.querySelectorAll('[data-en]').forEach(el=>{const s=dec(el.dataset[l]);if(/<b>/.test(s)){el.innerHTML=s.replace(/&(?![a-z]+;)/g,'&amp;')}else{el.textContent=s}});
+ const cards=a=>a.map(o=>`<div class="card"><b>${o[i]}</b><span class="small">${esc(o[2+i])}</span></div>`).join('');
+ document.getElementById('offers').innerHTML=cards(T.offers);document.getElementById('around').innerHTML=cards(T.around);
+ document.getElementById('pack').innerHTML=T.pack.map(p=>`<li>${esc(p[i])}</li>`).join('');
+ document.getElementById('steps').innerHTML=T.steps.map(s=>`<div>${esc(s[i])}</div>`).join('');
+ document.getElementById('why').innerHTML=T.why.map(w=>`<li>${dec(w[i])}</li>`).join('');
+ document.getElementById('l-en').setAttribute('aria-pressed',l==='en');document.getElementById('l-es').setAttribute('aria-pressed',l==='es');
+ try{localStorage.setItem('lang',l)}catch(e){}
+}
+let start='en';try{start=localStorage.getItem('lang')||'en'}catch(e){}
+document.getElementById('l-en').onclick=()=>render('en');document.getElementById('l-es').onclick=()=>render('es');
+render(start);
+}
+</script>
+</body>
+</html>
